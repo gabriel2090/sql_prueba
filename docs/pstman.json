@@ -1,0 +1,120 @@
+{
+    "info": {
+        "name": "CRUD Clientes API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "_postman_id": "crud-clientes-api"
+    },
+    "item": [
+        {
+            "name": "GET Todos los clientes",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:3000/clientes",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "clientes"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "GET Cliente por ID",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:3000/clientes/:id",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "clientes",
+                        ":id"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "POST Crear cliente",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"nombre_completo\": \"Laura D\\u00edaz\",\n  \"numero_identificacion\": \"CC-123456789\",\n  \"direccion\": \"Calle 12 #34-56\",\n  \"telefono\": \"3001234567\",\n  \"correo\": \"laura@example.com\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:3000/clientes",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "clientes"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "PUT Actualizar cliente",
+            "request": {
+                "method": "PUT",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"telefono\": \"3109876543\",\n  \"direccion\": \"Carrera 45 #23-11\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:3000/clientes/:id",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "clientes",
+                        ":id"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "DELETE Eliminar cliente",
+            "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:3000/clientes/:id",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "clientes",
+                        ":id"
+                    ]
+                }
+            }
+        }
+    ]
+}
